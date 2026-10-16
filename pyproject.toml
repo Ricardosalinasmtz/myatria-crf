@@ -1,0 +1,27 @@
+[project]
+name = "myatria-crf"
+version = "0.1.0"
+description = "Association analysis of baseline CRF variables with AF detection in the MY-ATRIA study"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2,<4",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "openpyxl>=3.1",
+    "tabulate>=0.9",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 88
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

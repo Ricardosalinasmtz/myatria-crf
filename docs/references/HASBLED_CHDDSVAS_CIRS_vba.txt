@@ -1,0 +1,204 @@
+Private Sub UpdateHasBled()
+Dim v As Double
+v = 0
+If Ipertensione = "Si" Then
+    v = v + 1
+End If
+If Precedente_Stroke = "Si" Then
+    v = v + 1
+End If
+If Renale_Compromessa = "Si" Then
+    v = v + 1
+End If
+If Epatica_Compromessa = "Si" Then
+    v = v + 1
+End If
+If Predisposizione_Sanguinamento = "Si" Then
+    v = v + 1
+End If
+If INR_Labile = "Si" Then
+    v = v + 1
+End If
+If Eta > 65 Then
+    v = v + 1
+End If
+If Farmaci_Sanguinamento = "Si" Then
+    v = v + 1
+End If
+If Alcolici = "Si" Then
+    v = v + 1
+End If
+HASBLED = v
+End Sub
+
+Private Sub UpdateChddsvas()
+Dim w As Double
+w = 0
+If Insufficienza_Cardiaca = "Si" Then
+    w = w + 1
+End If
+If Ipertensione = "Si" Then
+    w = w + 1
+End If
+If Eta > 74 Then
+    w = w + 2
+End If
+If Diabete = "Si" Then
+    w = w + 1
+End If
+If Precedente_Stroke = "Si" Then
+    w = w + 2
+End If
+If Malattia_Vascolare = "Si" Then
+    w = w + 1
+End If
+If Eta > 64 And Eta < 75 Then
+    w = w + 1
+End If
+If Sesso = "F" Then
+    w = w + 1
+End If
+CHDDSVAS = w
+End Sub
+
+Private Sub UpdateCIRS()
+Dim y As Double
+Dim z As Double
+y = 0
+z = 0
+If Not (IsNull(CIRS_Cardiaca)) Then
+    y = y + CIRS_Cardiaca
+    If CIRS_Cardiaca > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Ipertensione)) Then
+    y = y + CIRS_Ipertensione
+    If CIRS_Ipertensione > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Vascolare)) Then
+    y = y + CIRS_Vascolare
+    If CIRS_Vascolare > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Respiratoria)) Then
+    y = y + CIRS_Respiratoria
+    If CIRS_Respiratoria > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Occhio_Orecchio)) Then
+    y = y + CIRS_Occhio_Orecchio
+    If CIRS_Occhio_Orecchio > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Gastrointestinale_Sup)) Then
+    y = y + CIRS_Gastrointestinale_Sup
+    If CIRS_Gastrointestinale_Sup > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Gastrointestinale_Inf)) Then
+    y = y + CIRS_Gastrointestinale_Inf
+    If CIRS_Gastrointestinale_Inf > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Epatiche)) Then
+    y = y + CIRS_Epatiche
+    If CIRS_Epatiche > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Renali)) Then
+    y = y + CIRS_Renali
+    If CIRS_Renali > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Genito_Urinarie)) Then
+    y = y + CIRS_Urinarie
+    If CIRS_Genito_Urinarie > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Moscolo_Scheletriche)) Then
+    y = y + CIRS_Moscolo_Scheletriche
+    If CIRS_Moscolo_Scheletriche > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Nervoso)) Then
+    y = y + CIRS_Nervoso
+    If CIRS_Nervoso > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Endocrino_Metaboliche)) Then
+    y = y + CIRS_Endocrino_Metaboliche
+    If CIRS_Endocrino_Metaboliche > 0 Then
+        z = z + 1
+    End If
+End If
+If Not (IsNull(CIRS_Psichiatrico)) Then
+    y = y + CIRS_Psichiatrico
+    If CIRS_Psichiatrico > 0 Then
+        z = z + 1
+    End If
+End If
+If z > 0 Then
+    CIRS_Severita = Math.Round(y / z, 2)
+Else
+    CIRS_Severita = 0
+End If
+Dim x As Double
+x = 0
+If CIRS_Cardiaca > 2 Then
+    x = x + 1
+End If
+If CIRS_Ipertensione > 2 Then
+    x = x + 1
+End If
+If CIRS_Vascolare > 2 Then
+    x = x + 1
+End If
+If CIRS_Respiratoria > 2 Then
+    x = x + 1
+End If
+If CIRS_Occhio_Orecchio > 2 Then
+    x = x + 1
+End If
+If CIRS_Gastrointestinale_Sup > 2 Then
+    x = x + 1
+End If
+If CIRS_Gastrointestinale_Inf > 2 Then
+    x = x + 1
+End If
+If CIRS_Epatiche > 2 Then
+    x = x + 1
+End If
+If CIRS_Renali > 2 Then
+    x = x + 1
+End If
+If CIRS_Genito_Urinarie > 2 Then
+    x = x + 1
+End If
+If CIRS_Moscolo_Scheletriche > 2 Then
+    x = x + 1
+End If
+If CIRS_Nervoso > 2 Then
+    x = x + 1
+End If
+If CIRS_Endocrino_Metaboliche > 2 Then
+    x = x + 1
+End If
+If CIRS_Psichiatrico > 2 Then
+    x = x + 1
+End If
+CIRS_Comorbidita = x
+
+End Sub

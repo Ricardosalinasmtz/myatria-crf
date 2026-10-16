@@ -1,0 +1,793 @@
+ID_Paziente	Pz_Escluso	Criteria_Esclusione	Sesso	Eta	Peso	Altezza	Razza	Motivo_Ricovero	Palpitazioni	Letargia	Dispnea	Insonnia	Vertigini	Oppressione_Toracica	Ipertensione	Diabete	Malattia_Vascolare	Precedente_Stroke	Familiarita_FA	Ipertiroidismo	BPCO	Insufficienza_Cardiaca	Cardiopatia_Valvolare	Disfunzione_Sistolica	Farmaci_Sanguinamento	Predisposizione_Sanguinamento	Apnea_Notturna	Fumo_Tabacco	Alcolici	Droghe	Renale_Compromessa	Epatica_Compromessa	Anticoagulante	INR_Labile	FANS_Antiaggreganti	CIRS_Cardiaca	CIRS_Ipertensione	CIRS_Vascolare	CIRS_Respiratoria	CIRS_Occhio_Orecchio	CIRS_Gastrointestinale_Sup	CIRS_Gastrointestinale_Inf	CIRS_Epatiche	CIRS_Renali	CIRS_Genito_Urinarie	CIRS_Moscolo_Scheletriche	CIRS_Nervoso	CIRS_Endocrino_Metaboliche	CIRS_Psichiatrico	CIRS_Comorbidita	CIRS_Severita	CHDDSVAS	HASBLED	Mod_Rankin_Score	NIHSS	Ore_Monitoraggio_H12	Giorni_Monitoraggio_H3	AF_in_H12	AF_in_H3_Manually	AF_rilevato
+71	No		M	50	67	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	24	7	No	No	No
+72	No		M	75	73	165	Africana	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	0	24	7	No	No	No
+73	No		F	86	64	150	Caucasica	IS	Si	No	Si	No	No	No	No	No	No	No	NR	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	2	2	0	2	1	0	0	0	0	0	0	0	1	0	0	1.6	3	1	1	3	24	7	No	No	No
+74	No		F	79	72	153	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	3	0	2	24	7	No	No	No
+75	No		M	59	94		Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	NR	No	No	No	Si	No	Si	No	NR	NR	NR	NR	No	No	No	NR	Si	1	0	2	0	1	0	0	0	0	0	0	0	0	0	0	1.33	3	2	0	3	18	6	No	No	No
+76	No		F	88	63	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	24	6	No	No	No
+77	No		F	78	55	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	6	3	1	7	24	7	No	No	No
+78	No		M	69	93	182	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	0	23	7	No	No	No
+79	No		F	89	64	155	Caucasica	TIA	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	6	4	0	0	24	7	No	Si	Si
+80	No		M	66	82	170	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	0	3	24	7	No	No	No
+81	Si	Dati mancanti	M	71	85	180	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	10	24	0	No	No	No
+82	No		F	81	68	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	1	1	0	0	0	0	0	0	0	0	1	0	0	1	5	2	0	0	24	7	No	No	No
+83	No		M	55	70	170	Caucasica	IS	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	2	0	0	0	0	24	6	No	No	No
+84	No		M	66	110	186	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	2	1	2	6	24	6	No	No	No
+85	No		F	74	52	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	4	24	6	No	No	No
+86	No		M	82	55	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	NR	No	No	No	No	No	Si	Si	No	No	No	No	Si	No	No	No	Si	1	1	1	0	2	3	3	0	3	0	3	2	0	0	4	2.11	4	5	3	0	23	6	No	No	No
+87	Si	Dati mancanti	F	50	56	169	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	24	6	No	No	No
+88	Si	Dati mancanti	F	88	60	165	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	2	0	1	0	0	0	0	1	0	0	0	0	0	0	1.33	4	2	0	5	22	6	Si	No	Si
+89	No		F	72	65	157	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	6	24	7	No	No	No
+90	No		F	53	81	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	0	1	24	7	No	No	No
+91	No		F	81	62	162	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	1	24	7	No	No	No
+92	No		F	80	60	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	5	23	7	No	No	No
+93	Si	Dati mancanti	M	59	74	175	Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	7	No	No	No
+94	No		M	73			Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	3	0	9	24	7	No	No	No
+95	No		M	70	82	167	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	1	24	7	No	No	No
+96	No		M	57	85	177	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	3	22	6	No	No	No
+97	No		F	83	71	155	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	2	1	2	2	1	0	0	0	0	0	0	0	0	0	0	1.6	5	2	0	0	24	7	No	Si	Si
+98	No		M	74	68	173	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	0	1	0	0	0	1	0	0	0	0	2	0	0	0	0	1.33	1	2	0	6	24	7	No	No	No
+99	No		F	89	43	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	2	3	19	24	7	Si	No	Si
+100	Si	Dati mancanti	M	71	75	173	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	3	24	3	No	No	No
+101	No		F	56	72	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0.5	1	0	0	3	24	6	No	No	No
+102	No		M	57	79	174	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	1	1	1	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	2	24	6	No	No	No
+103	No		M	82	70	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	2	24	7	No	No	No
+104	Si	Dati mancanti	F	84	45	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	5	2	0	10	21	6	Si	No	Si
+105	No		M	52	70	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	21	7	No	No	No
+106	No		M	77	84	191	Caucasica	IS	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	3	24	7	No	No	No
+107	No		F	89	69	150	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	0	1	0	1	0	0	1.25	5	2	0	10	24	6	No	No	No
+108	No		M	72	78	175	Caucasica	IS	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	2	1	2	0	16	24	7	No	No	No
+109	No		F	67	97	161	Caucasica	IS	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	2	1	0	24	6	No	No	No
+110	No		F	80	71	156	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	4	1	0	3	24	6	No	No	No
+111	No		F	62	68	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1.33	1	1	0	4	24	6	No	No	No
+112	No		F	47	110	165	Caucasica	IS	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	24	6	No	No	No
+113	No		M	67	85	178	Caucasica	IS	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	1	24	5	No	No	No
+114	No		F	81	65	162	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	3	0	0	0	0	0	0	0	0	0	1	1.67	5	3	0	8	24	6	No	No	No
+115	No		F	83	44	150	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	2	0	0	0	0	0	0	2	0	1	0	0	1.4	3	1	0	3	24	7	No	No	No
+116	No		M	82	71	165	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	3	3	0	4	24	7	No	No	No
+117	No		F	87	70	153	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	3	24	7	No	No	No
+118	No		M	69	74	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	2	1	0	1	24	7	No	No	No
+119	No		M	77	67	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	2	1	2	0	0	2	2	0	0	0	0	0	0	1.57	2	1	0	2	24	7	No	No	No
+120	No		M	58	96	182	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	24	6	No	No	No
+121	Si	Dati mancanti	F	83			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	4	3	0	10	23	3	No	No	No
+122	No		M	83	65	175	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	NR	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	2	0	24	7	No	No	No
+123	Si	Dati mancanti	M	54	82	175	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	3	1	0	1	22	7	No	No	No
+124	No		F	89	58	155	Caucasica	IS	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	2	0	0	0	0	0	2	0	1	0	0	1.75	3	1	1	17	24	7	No	No	No
+125	Si	Dati mancanti	F	78	65	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	2	0	0	0	0	0	0	0	0	0	0	1.5	4	2	0	0	0	7	No	No	No
+126	No		F	82	69	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	3	1	0	11	24	7	No	No	No
+127	Si	Dati mancanti	F	46	50	160	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	6	16	6	No	No	No
+128	No		M	83	70	166	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	Si	3	1	3	0	0	0	0	0	3	0	0	0	0	0	3	2.5	4	4	0	6	24	7	No	No	No
+129	No		F	43	63	163	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	1	1	0	0	0	24	5	No	No	No
+130	Si	Dati mancanti	F	73	45	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	6	22	6	No	No	No
+131	No		M	60	77	170	Africana	IS	No	No	No	No	No	No	No	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	1	1	0	1	0	0	0	0	0	1	0	0	0	1	1	0	2	2	24	7	No	No	No
+132	No		M	48	78	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	2	1	0	1	23	6	No	No	No
+133	No		M	82	75	178	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	3	1	2	0	1	1	0	0	1	1	2	1	0	0	1	1.33	5	3	0	0	24	7	No	No	No
+134	Si	Dati mancanti	F	88	73	170	Caucasica	IS	No	No	No	No	Si	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	6	3	1	0	2	6	No	No	No
+135	Si	Dati mancanti	M	73	72	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	4	24	5	No	No	No
+136	No		M	82	76	171	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	3	0	3	24	7	No	No	No
+137	No		F	83	62	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	1	0	4	24	7	Si	No	Si
+138	No		M	54	130	186	Caucasica	IS	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	24	6	No	No	No
+139	No		M	74	83	178	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	0	10	22	7	No	No	No
+140	No		M	84	75	170	Caucasica	IS	NR	Si	No	NR	NR	NR	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	2	2	0	0	0	0	0	0	0	2	1	0	0	0	0	1.25	4	2	1	22	23	7	No	No	No
+141	No		F	72	61	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0.5	2	1	0	2	21	7	No	No	No
+142	No		F	80	57	151	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	3	3	24	6	No	No	No
+143	Si	Dati mancanti	M	67	78	178	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	1	1	0	4	23	7	No	No	No
+144	Si	Dati mancanti	M	54	70	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	23	6	No	No	No
+145	No		M	70	79	175	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	3	24	6	No	No	No
+146	Si	Dati mancanti	M	63	74	170	Asiatica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	0	21	3	6	No	No	No
+147	No		M	58	102	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	24	7	No	No	No
+148	No		M	80	80	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	2	1	0	1	24	7	No	Si	Si
+149	No		F	70	74	156	Caucasica	IS	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	0	23	6	No	No	No
+150	No		M	53	90	185	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	2	0	0	1.5	1	0	0	4	24	6	No	No	No
+151	No		F	85	50	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	1	0	0	0	0	0	0	0	2	0	0	0	0	1.33	5	2	2	4	18	7	No	No	No
+152	No		F	52	98	170	Caucasica	IS	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	2	24	7	No	No	No
+153	No		F	59	61	168	Caucasica	IS	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	0	6	23	7	No	No	No
+154	Si	Dati mancanti	M	80	79	174	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	1	3	1	0	1	24	7	No	No	No
+155	No		M	80	79	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	3	2	0	1	24	7	No	No	No
+156	No		M	60	84	177	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	1	0	1	0	0	0	0	0	0	0	1	0	0	0	1	2	1	0	1	24	5	No	No	No
+157	No		M	58	103	178	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	5	24	6	No	No	No
+158	No		F	67	82	164	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	Si	No	1	1	1	0	0	0	0	0	0	0	2	0	1	0	0	1.2	2	2	0	1	24	6	No	No	No
+159	No		M	78	70	186	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	1	0	2	1	0	0	0	0	0	0	0	0	0	0	1.33	2	1	1	18	24	7	No	No	No
+160	No		M	78	93	178	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	2	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1.25	3	2	0	4	23	7	No	No	No
+161	No		M	49	75	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	Si	No	Si	No	No	No	No	No	1	1	0	1	0	0	0	0	0	0	0	1	0	0	0	1	2	1	0	6	24	7	No	No	No
+162	No		M	54	93	178	Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	24	6	No	No	No
+163	No		F	87	60	150	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	4	2	0	0	24	6	No	No	No
+164	No		F	74	62	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	2	0	3	24	7	No	Si	Si
+165	No		M	66	110	178	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	Si	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	3	0	3	23	7	No	No	No
+166	No		F	47	67	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	10	24	7	No	No	No
+167	No		F	76	56	155	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	4	2	0	1	24	7	No	No	No
+168	No		M	89	78	176	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0.75	3	2	0	3	24	7	No	No	No
+169	No		F	85	80	158	Caucasica	IS	No	No	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	2	1	0	0	0	0	0	0	0	0	0	0	2	0	1.33	4	1	0	0	24	7	No	No	No
+170	No		M	75	97		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	4	24	6	No	No	No
+171	No		M	59	98	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	3	24	7	No	No	No
+172	No		M	65	70	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	1	0	0	0	0	0	0	2	0	0	0	1.5	1	0	0	2	24	7	No	No	No
+173	No		M	68	118	186	Caucasica	IS	No	No	No	No	Si	No	Si	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	2	0	0	0	0	0	0	0	0	0	0	2	0	0	2	3	3	0	0	24	6	No	No	No
+174	No		M	83	65	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	2	1	0	1	24	7	No	No	No
+175	No		F	74	70	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.67	3	2	0	18	24	7	No	No	No
+176	No		F	74	60	160	Caucasica	IS	No	No	No	No	Si	No	Si	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	1	2	0	0	0	0	0	0	0	0	1	0	2	1	0	1.5	4	3	0	2	23	6	No	No	No
+177	No		F	89	62	157	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	3	0	0	0	1	3	3	1	3	21	24	7	No	No	No
+178	No		M	71	70	168	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	3	0	0	0	0	0	0	0	0	3	0	0	2	2.33	4	3	4	3	24	7	No	No	No
+179	No		F	88	60	165	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	6	24	6	No	Si	Si
+180	No		F	44	68	165	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	Si	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	2	24	7	No	No	No
+181	No		M	89	55	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	9	24	7	No	No	No
+182	No		F	69	85	170	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	2	2	1	2	0	0	0	0	0	0	2	2	0	0	0	1.83	4	3	0	13	24	5	No	DC	No
+183	No		M	55	119	171	Asiatica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	1	24	7	No	No	No
+184	No		M	48	81		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	23	7	No	No	No
+185	No		M	76	75	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	1	0	0	0	0	2	0	0	0	0	0	0.5	2	1	0	4	24	6	No	No	No
+186	No		M	36	133		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	24	7	No	No	No
+188	No		M	70	89		Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	2	1	0	1	0	0	0	0	0	0	3	0	0	1	1	1.75	4	2	0	11	24	7	No	DC	No
+189	No		F	70	69		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	0	24	7	Si	DC	Si
+190	No		M	58	65	163	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	NR	No	0	2	1	0	0	0	0	0	0	0	0	0	0	0	0	1.5	2	1	0	0	24	6	No	DC	No
+191	Si	Dati mancanti	M	89	75	170	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	2	1	2	0	1	0	0	0	0	0	0	0	0	0	0	1.5	4	2	0	18	20	1	No	DC	No
+192	No		M	80	85	172	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	2	24	7	No	No	No
+193	No		M	83	65		Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	9	24	7	No	DC	No
+194	No		F	45	53	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	3	23	5	No	DC	No
+195	No		F	65	55	160	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	2	2	0	0	0	1.67	4	1	2	22	24	7	No	No	No
+196	No		M	75	80	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	8	24	7	Si	DC	Si
+197	No		M	82			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	1	24	7	No	DC	No
+198	No		F	67			Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	2	0	0	0	0	0	0	0	0	0	0	2	0	0	1.67	7	3	0	4	24	5	No	No	No
+199	Si	Dati mancanti	M	89	50		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	9	24	4	No	No	No
+200	No		M	76	100		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	23	24	7	Si	DC	Si
+201	No		M	81			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	No	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	2	1	0	3	24	7	No	No	No
+202	No		M	51	80		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	NR	No	0	1	1	2	0	0	0	1	0	0	0	0	0	0	0	1.25	0	0	0	3	24	7	No	No	No
+203	No		M	80	90	170	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	1.5	4	2	0	3	24	7	No	DC	No
+204	No		F	89	70	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	2	0	1	0	1.5	4	2	3	7	24	7	No	DC	No
+205	No		F	89	75	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	Si	No	No	NR	Si	0	1	0	0	0	0	0	0	1	0	0	0	0	1	0	1	3	2	3	9	20	7	No	DC	No
+206	No		F	67			Caucasica	IS	No	No	Si	No	No	No	No	No	No	Si	NR	No	No	No	NR	NR	Si	Si	NR	No	No	No	No	No	No	NR	Si	0	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	4	4	0	7	24	7	No	DC	No
+207	No		M	83	77	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	1	0	4	0	0	0	0	1	0	0	0	0	1	1.67	2	1	0	0	24	7	No	DC	No
+208	No		M	89			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	3	1	0	0	0	0	0	0	0	0	0	0	1	1.67	3	2	0	2	24	7	No	DC	No
+209	No		M	44	65		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	24	7	No	DC	No
+210	No		F	78	56	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	1	0	0	24	6	No	DC	No
+211	No		M	60	75	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	23	7	No	DC	No
+212	No		M	78	75	174	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	0	1	0	0	0	0	0	0	1	0	0	2	0	0	0	1.33	2	2	0	2	24	7	No	No	No
+213	No		F	84	40	158	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	3	0	0	24	7	No	No	No
+214	No		M	47	97	168	Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	19	6	No	DC	No
+215	No		F	89	66	165	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	1	6	4	0	18	24	6	No	DC	No
+216	No		M	88	85	175	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	Si	No	No	Si	No	No	No	Si	No	No	No	No	No	Si	No	No	No	Si	2	1	2	1	0	0	0	0	1	0	0	1	0	0	0	1.33	6	5	0	3	24	7	No	DC	No
+217	Si	Dati mancanti	F	89	60	156	Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	2	0	0	1	0	0	0	1	0	0	0	0	0	0	1.25	3	2	3	0	23	6	No	DC	No
+218	No		M	57	90	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	1	0	2	24	6	No	DC	No
+219	No		F	78	61	158	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	2	0	1	3	1	1	12	24	6	No	DC	No
+220	No		F	84	65	172	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	4	2	3	1	24	6	No	DC	No
+221	No		F	82	79	165	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	0	24	7	No	DC	No
+222	No		F	50	69	171	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	4	0	0	0	0	1	0	0	0	1	2.5	1	0	0	0	23	7	No	No	No
+223	No		M	57	95	175	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	2	0	0	1.33	1	0	2	14	24	7	No	No	No
+224	No		M	78	80	170	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	1	2	0	0	0	0	0	0	0	2	0	0	1.4	3	1	0	1	24	7	No	DC	No
+225	No		F	74	40	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	2	0	0	0	0	0	0	0	0	0	0	0	1.33	2	1	0	22	24	7	No	DC	No
+226	No		F	65	90	160	Caucasica	IS	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	2	0	0	0	0	1.5	2	0	0	4	24	7	No	No	No
+227	Si	Dati mancanti	M	64	94	180	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	Si	1	1	2	0	0	0	0	0	0	0	0	0	0	0	0	1.33	2	2	0	2	24	5	No	DC	No
+228	No		F	85	77	162	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	3	1	0	9	24	6	No	DC	No
+229	No		M	70			Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	23	5	No	No	No
+230	No		M	77	84	178	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	4	2	0	4	23	7	No	No	No
+231	Si	Dati mancanti	F	72	52	162	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	3	0	11	24	3	No	No	No
+232	Si	Dati mancanti	M	75			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	2	23	7	No	DC	No
+233	Si	Dati mancanti	M	72	66	170	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	2	2	0	0	0	0	0	0	0	0	1	0	0	0	0	1.67	3	3	0	5	24	0	No	DC	No
+234	Si	Dati mancanti	F	87	55	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	1	1	0	0	0	0	0	0	0	0	1	3	2	1	5	24	2	No	DC	No
+235	No		M	71	70	170	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	1	3	3	0	4	24	7	No	DC	No
+236	No		F	85	60	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	2	0	0	0	0	0	0	0	0	1	0	0	0	0	1.5	5	2	0	0	24	7	No	DC	No
+237	No		F	46	61	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	24	7	No	DC	No
+238	No		F	54	65	160	Caucasica	IS	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	2	24	7	No	DC	No
+239	No		F	66	59	173	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	2	24	6	No	No	No
+240	Si		F	64			Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	4	16	7	No	DC	No
+241	Si	Dati mancanti	M	89	70	167	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	1	0	2	0	0	0	0	1	0	0	0	0	1.5	3	2	1	5	24	4	No	No	No
+242	Si	Dati mancanti	M	45			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	1	0	0	0	0	0	0	0	0	2	0	1	1	1	0	0	22	7	No	DC	No
+243	No		M	88	56	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	1	2	1	0	2	24	7	No	DC	No
+244	No		F	89	88	168	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	2	0	0	0	0	0	1	1	0	0	0	0	1.25	4	2	3	18	24	6	Si	DC	Si
+245	No		M	61	87	165	Africana	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	Si	No	No	No	No	No	Si	No	No	No	Si	1	1	0	0	0	0	0	0	1	0	0	1	0	0	0	1	2	3	1	10	24	7	No	No	No
+246	No		M	74	65	168	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	0	2	0	1	0	0	0	0	0	2	0	0	2	0	0	1.25	3	2	0	3	24	7	Si	DC	Si
+247	No		M	73	82	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	0	24	7	No	No	No
+248	No		F	85	68	155	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	NR	No	Si	No	No	NR	Si	No	No	No	No	No	No	No	No	No	No	0	2	1	1	0	0	0	0	0	0	3	0	0	0	1	1.75	4	3	1	4	24	7	No	DC	No
+249	No		M	82	98	180	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	1	1	2	0	0	0	0	0	0	0	0	0	0	0	0	1.33	6	4	3	8	24	7	No	DC	No
+250	No		M	89	75	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	NR	No	No	NR	No	No	Si	Si	No	No	No	No	No	No	No	No	Si	1	2	0	1	0	0	0	0	0	1	0	0	0	1	0	1	2	3	3	3	24	7	No	DC	No
+251	No		F	45	51	153	Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	24	7	No	DC	No
+252	Si	Dati mancanti	F	82	43		Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	2	0	0	0	0	0	0	2	0	0	2	4	1	1	16	21	1	No	DC	No
+253	Si	Dati mancanti	M	76	81		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	2	1	0	0	24	4	Si	DC	Si
+254	No		M	70	85	180	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	2	2	0	2	24	7	No	No	No
+255	No		F	62	53	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	24	6	No	DC	No
+256	No		M	72	109	180	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	Si	No	No	Si	Si	Si	No	No	No	Si	No	No	No	No	No	No	NR	Si	2	1	1	2	0	1	1	0	0	1	1	2	2	0	0	1.3	5	2	1	8	24	7	No	No	No
+257	No		F	72	67	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	1	24	7	No	DC	No
+258	No		M	81	54	177	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	2	0	2	0	0	0	0	0	0	0	2	3	2	0	2	24	6	No	DC	No
+259	Si	Dati mancanti	F	55	88	162	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	2	24	4	No	DC	No
+260	No		M	85	73	164	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	NR	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	2	2	3	1	0	0	0	0	3	0	0	0	0	0	2	2.2	5	4	0	6	24	7	No	No	No
+261	No		M	84	80	175	Caucasica	TIA	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	0	2	1	0	0	0	1.5	5	3	3	1	23	7	No	DC	No
+262	No		M	63	81	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	Si	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	0	0	0	9	24	7	No	No	No
+263	No		M	62	86	172	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	23	7	No	No	No
+264	No		F	84	62	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	4	1	0	2	24	7	No	No	No
+265	No		M	79	78	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	25	24	7	Si	DC	Si
+266	No		M	68	77	175	Caucasica	IS	No	No	No	No	Si	No	Si	No	Si	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	3	3	0	1	24	6	No	No	No
+267	Si	Dati mancanti	M	82	69	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	Si	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	1	3	4	0	8	0	7	No	No	No
+268	No		M	82	77	176	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	19	21	7	No	DC	No
+269	No		F	53	86	179	Caucasica	TIA	Si	Si	No	Si	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	No	0	1	0	0	0	0	0	0	0	0	1	0	1	0	0	1	1	1	0	0	24	7	No	DC	No
+270	No		F	53	65	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	11	24	7	No	DC	No
+271	No		F	79	57	165	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	Si	0	1	2	0	0	0	0	0	0	2	0	0	0	0	0	1	5	2	0	17	24	6	No	No	No
+272	No		F	77	65	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	5	3	0	1	23	7	No	No	No
+273	No		F	75	76	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	2	24	7	No	DC	No
+274	No		M	75	80	176	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	8	22	7	No	No	No
+275	No		M	85	84	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0.5	3	2	0	0	24	7	No	No	No
+276	No		M	75	76	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	2	1	0	2	24	7	No	DC	No
+277	No		M	63	105	175	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	Si	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	0	2	0	1	0	0	0	0	0	0	0	0	2	0	0	1.67	2	2	0	9	24	5	No	No	No
+278	No		M	63	80	180	Caucasica	IS	No	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	13	24	7	Si	DC	Si
+279	No		F	66	59	164	Caucasica	TIA	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	24	7	No	DC	No
+280	No		F	76	77	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	1	0	0	0	0	0	1	0	1	0	0	1	4	2	1	4	24	7	No	DC	No
+281	No		F	73	51	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	1	1	0	0	0	0	0	0	1	0	0	1	2	1	0	2	24	6	No	No	No
+282	Si	Dati mancanti	M	82	50	150	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	2	0	7	No	DC	No
+283	No		F	71	76	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	1	0	1	1	0	0	1	2	1	2	0	0	1.14	2	1	0	6	24	6	No	No	No
+284	No		M	45	73	178	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	6	24	6	No	No	No
+285	No		M	78	69	174	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0.67	4	2	0	0	24	6	No	No	No
+286	No		M	62	116		Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	24	7	No	No	No
+287	No		M	65	100	170	Caucasica	IS	No	No	No	No	Si	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	2	0	1	0	0	0	0	0	0	0	0	2	0	0	1.67	3	1	0	0	24	6	No	No	No
+288	No		M	65	94	178	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	2	0	0	0	0	0	0	0	0	2	2	0	2	2	1	0	1	21	7	No	No	No
+289	No		M	61	77	180	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	Si	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	1	0	20	24	6	No	No	No
+290	No		F	77	102	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	2	24	6	No	No	No
+291	Si	Dati mancanti	F	77	61		Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	0	1	0	1	5	2	0	2	0	7	No	No	No
+292	No		M	66	107	183	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	0	1	0	0	0	0	0	0	4	0	0	0	0	0	1	2.5	3	3	0	2	24	6	No	No	No
+293	No		F	71	55	168	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	1	24	7	No	No	No
+294	No		M	72	74	162	Caucasica	TIA	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1	2	3	0	0	24	7	No	No	No
+295	Si	Dati mancanti	F	58	93	163	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	2	0	1	0	0	1.33	1	0	0	10	23	3	No	No	No
+296	No		F	76	85	162	Caucasica	IS	No	Si	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	2	0	0	1	1	0	0	2	0	0	1	0	0	1	5	1	0	16	24	7	No	No	No
+297	No		M	78	80	180	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	2	0	2	0	0	0	0	2	0	0	0	0	0	1.2	7	4	0	22	24	7	No	No	No
+298	No		F	83			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	4	24	7	Si	DC	Si
+299	No		M	59	85	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	9	24	7	No	No	No
+300	No		M	66	71	183	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	23	7	No	DC	No
+302	No		M	82	85	180	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	2	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	4	2	0	3	24	7	No	No	No
+303	No		M	89	68	178	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	2	0	2	24	6	No	No	No
+304	No		F	83	60	165	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0.67	4	2	1	5	24	6	No	No	No
+305	No		M	63	67	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	2	24	7	No	No	No
+306	No		F	82	66	160	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	NR	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	2	2	2	0	0	0	0	0	0	0	0	1	0	0	0	1.75	5	3	0	3	24	7	No	No	No
+307	No		M	72	77	167	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	11	24	7	No	No	No
+308	Si	Altro	M	53	70	170	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	No	No	No
+309	Si	Dati mancanti	M	64	64	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	1	2	0	0	9	0	No	No	No
+310	No		F	86	77	168	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	1	1	0	0	0	0	0	0	2	0	0	0	0	2	0	1.33	4	3	0	5	24	7	No	DC	No
+311	No		F	56	60	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	24	7	No	No	No
+312	Si	Dati mancanti	M	63	79	181	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	2	0	1	0	0	0	0	0	0	0	2	3	0	1.5	3	1	2	5	0	0	No	No	No
+313	No		F	82	75	170	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	3	1	0	0	0	0	0	0	0	0	0	0	1	0	1	1.67	4	3	0	4	24	6	No	No	No
+314	Si	Dati mancanti	F	83	70	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	1	2	0	1	3	1	3	4	21	3	Si	DC	Si
+315	No		F	85	50	148	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	1	1	0	0	0	0	0	0	1	1	0	1	5	2	3	5	24	7	No	No	No
+316	No		M	51	90	183	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	24	6	No	DC	No
+317	No		F	86	59	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	4	1	0	1	23	7	No	DC	No
+318	No		M	78	89	182	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	2	1	0	0	0	0	0	0	0	0	0	2	0	0	1.67	4	2	0	0	22	7	No	DC	No
+319	No		F	79	112	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	3	13	24	6	No	DC	No
+320	No		M	82	56	160	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	3	1	0	0	24	7	No	DC	No
+321	No		F	83	72	158	Caucasica	IS	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	1	0	0	0	2	0	0.5	4	3	0	9	24	7	Si	DC	Si
+322	No		F	89	80	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	7	24	7	No	No	No
+323	No		M	81	69	172	Caucasica	TIA	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0.75	4	2	0	1	23	6	No	No	No
+324	No		M	62	76	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	22	6	No	No	No
+325	No		M	54	87	184	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	23	7	No	No	No
+326	No		F	75	90	166	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	2	0	1	0	0	1.33	3	1	2	5	24	7	No	No	No
+327	No		F	67			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	3	2	0	15	24	7	Si	No	Si
+328	No		M	59	92	170	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	1	0	0	2	24	7	No	No	No
+329	No		M	84	70	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	3	2	0	0	24	6	No	No	No
+330	No		M	59	100	170	Caucasica	IS	No	No	Si	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	1	1	1	0	1	2	1	0	1	24	6	No	DC	No
+331	No		M	31	100	170	Caucasica	IS	No	No	No	No	Si	No	Si	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	0	1	0	1	0	1	0	0	0	0	0	0	1	0	0	1	2	1	0	5	24	6	No	DC	No
+332	No		M	69	85	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	2	24	7	No	No	No
+333	No		M	77	85	170	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	1	24	6	No	DC	No
+334	Si	Dati mancanti	F	89	45	150	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	1	0	6	24	1	No	No	No
+335	No		F	30	89	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	2	24	7	No	No	No
+336	No		M	69	90	180	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	Si	Si	No	NR	Si	No	No	No	No	No	No	No	No	No	No	2	0	0	1	0	0	0	0	0	1	0	0	1	0	0	1	3	2	0	4	24	7	No	No	No
+337	No		M	58	73	167	Caucasica	IS	No	No	No	No	No	Si	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	0	1	0	0	0	0	0	0	0	0	1	1	0	0	1	2	2	0	3	24	7	No	No	No
+338	No		F	82	76	164	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	3	0	0	0	0	0	0	0	1	2	4	2	0	17	24	7	No	No	No
+339	No		M	45	75	175	Asiatica	IS	Si	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	1	24	7	No	No	No
+340	No		F	75	79	155	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	4	2	0	1	24	7	No	No	No
+341	No		F	47	50	165	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	23	7	No	No	No
+342	Si	Decisione del Paziente	M	75	70	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	0	0	0	No	No	No
+343	No		M	76			Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	4	2	2	2	24	7	No	DC	No
+344	No		M	76	51		Caucasica	IS	Si	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	2	5	3	1	2	24	7	No	DC	No
+345	No		F	58	64		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	1	0	0	20	24	6	No	No	No
+346	No		F	88			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	3	0	17	24	7	No	No	No
+347	No		F	56	85	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	24	7	No	No	No
+348	No		M	60	115	161	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0.5	2	0	0	2	21	7	No	No	No
+349	No		M	59	86	176	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	2	0	0	0	0	3	0	0	0	0	0	0	0	0	1	2.5	0	1	0	2	24	7	No	No	No
+350	No		F	51	60	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	0	0	1	0	0	0	0	0	0	0	0	0	0	2	0	1	1	1	0	6	24	7	No	No	No
+351	No		M	73	60	158	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1.25	2	2	0	2	24	7	No	No	No
+352	No		M	70	104	178	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	2	24	6	No	DC	No
+353	No		F	84	61	152	Caucasica	IS	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	3	0	6	24	7	No	DC	No
+354	No		M	45	73	173	Caucasica	IS	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	24	5	No	No	No
+355	Si	Altro	F	75	65	150	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	1	0	18	24	2	No	No	No
+356	Si	Dati mancanti	M	44	83	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	6	No	No	No
+357	No		M	75	72	185	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	4	24	7	No	Si	Si
+358	No		M	44	74	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	6	24	7	No	No	No
+359	No		M	74			Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	17	19	7	No	No	No
+360	No		M	75	78	173	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	2	1	0	1	24	6	No	No	No
+361	No		F	79	74	170	Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	2	2	24	7	No	No	No
+362	No		F	75	93	178	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	Si	No	Si	Si	Si	No	No	No	No	No	Si	No	No	2	1	1	0	0	0	0	0	0	0	1	0	1	0	0	1.2	5	3	3	7	23	7	No	No	No
+363	No		M	73			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	3	24	6	No	No	No
+364	No		F	81	62	159	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	4	3	0	23	24	7	No	No	No
+365	No		F	62	82	165	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	0	1	0	2	0	0	0	0	2	0	0	0	1	0	0	1.5	3	2	0	10	24	7	No	No	No
+366	No		F	79	63	164	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	2	0	0	0	0	0	1	0	0	0	0	1.5	3	1	0	17	23	5	No	No	No
+367	No		F	83	86	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	1	0	12	24	6	No	No	No
+368	No		M	71			Caucasica	IS	No	No	No	No	Si	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	2	0	3	24	7	No	No	No
+369	No		F	67	80	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	1	0	0	0	0	0	0	0	1	0	1	0	0	1	3	1	0	2	24	7	No	No	No
+370	No		F	57	70	165	Caucasica	IS	NR	NR	NR	NR	NR	NR	No	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	0	2	0	0	0	4	0	0	0	0	0	0	0	1	3	2	1	0	13	24	6	No	No	No
+371	No		M	72	68	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	2	2	0	1	24	6	No	No	No
+372	No		M	58	83	183	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	24	7	No	No	No
+374	No		M	84	98	180	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	4	24	7	Si	No	Si
+375	No		F	83	72	168	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	2	1	0	0	2	0	0	0	2	1	0	0	0	0	0	1.4	4	2	0	17	22	7	No	No	No
+376	No		F	68	70	131	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	2	1	0	1	18	6	No	No	No
+377	No		F	86	48	164	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	1.5	5	2	2	4	24	6	No	No	No
+378	Si	Dati mancanti	M	73	73	173	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	4	24	4	No	No	No
+379	No		F	88	62	150	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	Si	No	No	Si	1	1	1	0	0	0	0	0	1	0	0	0	0	0	0	1	4	3	0	3	24	5	Si	DC	Si
+380	No		F	83	90	163	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	2	0	6	24	6	No	DC	No
+381	No		M	73	75	172	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	3	3	0	17	24	7	No	No	No
+382	No		M	75	79	182	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	1	0	0	0	0	0	1	1	0	0	1	6	3	0	4	24	7	Si	Si	Si
+383	No		M	74	67	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	2	0	0	0	0	0	0	0	0	0	0	1.5	3	2	0	3	24	7	Si	Si	Si
+384	Si	Dati mancanti	F	76	90	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	13	24	4	No	No	No
+385	No		M	59	103	196	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	24	6	No	No	No
+386	No		F	80	75	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	3	1	24	6	No	No	No
+387	No		M	74	64	170	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	4	3	0	2	24	7	No	No	No
+388	No		F	81	77	166	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	1	24	7	No	No	No
+389	No		M	68	77	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	2	0	0	0	0	0	0	0	0	0	0	1.33	1	1	0	6	24	7	No	No	No
+390	No		M	62	75	174	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0.5	0	0	0	19	24	7	No	DC	No
+391	No		M	58	90	181	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	11	24	6	No	No	No
+392	No		F	85	62	160	Caucasica	IS	No	Si	No	No	Si	No	No	No	Si	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	3	1	1	0	0	0	2	0	0	0	0	1	0	0	1	1.6	6	2	1	3	24	7	No	DC	No
+393	No		F	89	82	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	1	0	0	1.5	4	1	0	4	24	7	No	DC	No
+394	No		M	54			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	2	1	2	0	0	2	0	0	0	0	0	0	0	0	0	1.75	1	1	0	2	24	6	No	No	No
+395	No		M	53	90	186	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	24	6	No	No	No
+396	No		F	87	40	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	5	3	1	2	24	7	No	No	No
+397	Si	Dati mancanti	F	54	132	159	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	1	0	0	0	0	1	0	0	0	0	1.25	4	2	1	3	24	1	No	No	No
+398	No		M	60	80	180	Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	No	Si	Si	NR	No	No	No	No	No	No	No	NR	Si	No	No	No	No	No	No	No	3	2	0	2	0	0	0	0	0	1	0	1	0	0	1	1.6	4	2	1	11	23	6	No	No	No
+399	No		M	56	70	175	Asiatica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	2	0	0	0	25	24	7	No	No	No
+400	No		M	80	62	172	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	4	22	7	No	No	No
+401	No		M	79	80	178	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	8	24	7	No	No	No
+402	No		M	40	93	175	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	1	3	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	1	0	2	22	6	No	DC	No
+403	No		F	71	92	162	Caucasica	IS	No	No	No	No	Si	No	Si	NR	No	No	No	NR	No	NR	NR	NR	No	No	NR	No	No	No	No	No	NR	NR	NR	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	5	24	7	No	DC	No
+404	No		F	74	57	170	Caucasica	IS	NR	No	No	No	No	No	Si	No	No	No	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	NR	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	2	0	6	24	7	No	DC	No
+405	No		F	75	59	150	Asiatica	IS	No	No	No	No	No	No	No	Si	NR	NR	NR	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	3	0	1	3	4	2	0	18	24	7	No	DC	No
+406	No		M	53			Caucasica	IS	NR	NR	NR	NR	NR	NR	No	No	No	Si	NR	No	No	No	No	NR	Si	No	NR	No	NR	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	2	2	0	20	23	7	No	DC	No
+407	No		M	62	70	175	Asiatica	IS	No	No	No	No	No	No	No	No	No	No	NR	No	Si	No	No	No	No	No	NR	No	No	No	No	No	No	No	No	0	2	0	2	0	2	0	0	0	0	1	0	0	0	0	1.75	0	0	0	6	23	7	No	No	No
+408	No		F	86	46	152	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	3	1	2	4	24	6	No	DC	No
+409	Si	Dati mancanti	M	89	65	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	17	0	0	No	No	No
+410	Si	Dati mancanti	M	62	90	173	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	7	No	No	No
+411	Si	Dati mancanti	F	86	54		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	4	2	0	3	24	4	No	DC	No
+412	Si	Dati mancanti	M	58	90	180	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	Si	No	No	No	No	Si	No	No	Si	No	No	Si	2	0	0	1	0	0	0	1	0	0	0	0	1	0	0	1.25	2	2	0	12	17	4	No	No	No
+413	Si	Dati mancanti	F	63	69	167	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	1	0	0	0	0	0	1	0	0	0	0	1	2	1	0	2	24	2	No	No	No
+414	No		F	21	55	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1.5	3	1	0	2	18	6	No	No	No
+415	No		F	73	60	148	Caucasica	IS	No	No	Si	Si	No	No	Si	No	Si	No	NR	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	2	1	0	0	0	0	0	0	0	1	0	0	0	0	1.33	4	2	0	1	24	6	No	No	No
+416	No		F	68	72	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	1	24	7	No	No	No
+417	No		M	55	82	171	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	2	1	0	3	18	7	No	No	No
+418	No		M	56	87	178	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	7	22	7	No	No	No
+419	No		F	81	69	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	3	2	0	6	24	6	Si	No	Si
+420	No		F	89	50	158	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	1	4	2	0	18	24	7	No	Si	Si
+421	No		M	85	70	166	Caucasica	TIA	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	1	0	1	0	0	1	5	2	2	0	24	7	No	No	No
+422	No		F	85	76	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	2	3	24	6	No	No	No
+423	Si	Decisione del Paziente	M	83	65		Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	4	3	0	8	0	0	No	No	No
+424	No		M	72	72	170	Caucasica	IS	Si	No	No	No	No	No	Si	No	Si	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	1	1	1	1	0	0	0	0	0	0	1	0	0	0	0	1	3	2	0	3	24	7	No	No	No
+425	Si	Decisione del Paziente	M	82	64	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	Si	0	2	0	0	0	0	0	0	0	2	0	2	0	0	0	1.33	5	5	1	1	0	0	No	No	No
+426	No		M	57	105	185	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	24	7	No	No	No
+427	No		M	75	67	165	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	2	0	0	0	0	0	0	0	2	0	0	0	0	2	3	1	0	0	24	7	No	DC	No
+428	Si	Dati mancanti	F	70	70	164	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	1	0	0	0	0	0	1	1	0	0	0	1	3	1	0	9	24	0	No	No	No
+429	No		M	56	91	167	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	Si	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	1	24	7	No	No	No
+430	No		F	74	60	162	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	1	24	7	No	No	No
+431	No		M	72	85	174	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	0	0	1	0	0	0	0	1	0	0	0	0	0	0	1	2	1	0	0	24	6	No	No	No
+432	No		M	76	76	167	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0.5	3	1	0	3	24	7	No	No	No
+433	No		M	48	76	178	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	17	7	No	DC	No
+434	No		M	43	70	171	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	Si	Si	Si	No	No	No	No	No	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	0	2	0	5	23	5	No	No	No
+435	No		M	87	87	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	1	0	1	0	0	0	0	0	0	0	0	0	1	2	1	0	0	24	7	No	No	No
+436	No		M	89	68	174	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	3	1	0	0	24	7	No	No	No
+437	No		F	56	57	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	16	7	No	No	No
+438	Si	Dati mancanti	F	56	70	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	2	1	0	2	0	7	No	No	No
+439	Si	Dati mancanti	M	73	84	172	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	2	0	0	0	0	1	0	0	0	0	2	0	0	0	0	1.67	2	2	2	0	24	0	No	No	No
+440	No		F	82	52	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	5	2	0	4	24	7	No	Si	Si
+441	No		M	88			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	2	1	0	4	24	7	No	No	No
+442	No		M	47	93	185	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	2	2	0	0	0	0	0	0	0	0	0	0	0	0	2	3	2	0	0	24	6	No	No	No
+443	Si	Dati mancanti	M	89	75		Caucasica	IS	No	No	No	Si	No	No	Si	Si	Si	No	NR	No	No	No	No	No	Si	No	NR	No	No	No	No	No	No	No	No	1	2	1	0	0	0	0	0	1	1	0	0	1	0	0	1	5	3	0	16	24	1	No	Si	Si
+444	No		M	83	70	165	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	1	4	2	0	9	24	6	No	No	No
+445	No		M	77	61	162	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	1	0	2	0	0	0	0	1	0	0	0	0	0	1	2	1	0	22	24	7	Si	No	Si
+446	No		M	50	88		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	1	0	3	24	7	No	No	No
+447	No		M	89	79		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	1	0	0	1	0	0	0	0	1	0	0	0	0	0	0	1	2	2	0	6	24	5	No	DC	No
+448	No		F	71	59	168	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	Si	Si	Si	Si	No	No	Si	No	No	No	No	No	No	Si	2	1	1	2	0	1	0	0	0	0	0	0	0	0	0	1.4	5	3	0	1	24	7	No	No	No
+449	No		M	65	70	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	4	23	7	No	No	No
+450	No		M	77	82	173	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	0	2	0	0	0	0	1.67	3	1	0	7	23	7	No	No	No
+451	No		F	89	55		Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1.5	4	1	2	1	23	6	No	No	No
+452	Si	Dati mancanti	F	87	52	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	3	23	4	No	No	No
+453	Si	Dati mancanti	M	42			Asiatica	IS	No	Si	No	No	No	No	No	No	NR	Si	NR	NR	NR	No	No	No	NR	NR	NR	NR	NR	NR	No	No	NR	NR	NR	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	2	2	1	0	15	21	1	No	No	No
+454	No		F	65	76	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	NR	NR	Si	No	No	No	No	No	No	No	No	No	NR	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	3	2	0	4	24	7	No	DC	No
+455	No		F	84	58		Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	Si	0	0	0	0	0	1	0	0	0	0	0	1	1	0	0	1	5	2	0	1	24	7	No	DC	No
+456	No		M	71	77	170	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	Si	No	No	No	No	Si	No	No	No	No	Si	No	No	No	Si	2	1	1	1	0	0	2	0	2	0	1	0	1	0	0	1.38	2	3	0	1	24	6	No	No	No
+457	No		M	63	79	186	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	2	17	7	No	No	No
+458	No		F	86	83	166	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	2	24	7	No	No	No
+459	No		M	72	71	174	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	NR	NR	NR	NR	No	No	No	Si	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	2	2	0	3	24	5	No	No	No
+460	No		M	58	91		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	14	24	5	No	DC	No
+461	No		F	60	73	168	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	0	0	24	24	7	No	No	No
+462	No		M	69	75	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	4	0	24	24	6	No	No	No
+463	No		F	83	50	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	3	24	7	No	No	No
+464	Si	Decisione del Paziente	F	70	72	160	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	4	2	0	1	24	0	No	No	No
+465	No		F	74			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	2	1	0	4	24	7	No	No	No
+466	No		M	48	85	178	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	2	1	1	0	17	24	6	No	No	No
+467	No		M	78	70	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	1	1	0	2	0	0	0	1	2	1	2	6	24	7	No	DC	No
+468	No		F	64	71		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	0	24	7	No	No	No
+469	No		F	84	52	162	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	1	12	23	6	No	DC	No
+470	No		F	54	100	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	4	2	0	3	23	6	No	No	No
+471	No		F	74	72		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	2	0	3	24	6	No	DC	No
+472	No		F	87	40	160	Caucasica	IS	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	1	0	23	24	7	No	No	No
+473	No		F	58	75		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	2	0	0	2	2	1	0	1	24	6	No	No	No
+474	No		F	71	90	165	Caucasica	IS	Si	No	Si	Si	Si	No	Si	No	No	No	No	No	Si	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	0	2	3	2	0	1	0	0	0	0	1	0	2	0	1	1.83	2	1	0	2	23	7	No	No	No
+475	No		F	86			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	NR	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	4	3	0	17	24	6	No	DC	No
+476	No		F	81	53	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	1	0	23	24	7	Si	DC	Si
+477	No		F	53	91	182	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	Si	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	3	24	7	No	DC	No
+478	No		M	85	70	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	4	2	0	0	24	7	No	DC	No
+479	No		F	89			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	17	24	6	No	DC	No
+480	No		F	81	44	150	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	1	2	9	24	6	No	No	No
+481	No		M	87	84	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	NR	No	No	No	Si	No	No	No	No	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1	3	3	0	0	21	7	No	Si	Si
+482	No		F	89	61	155	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	4	3	2	0	24	6	No	No	No
+483	Si	Dati mancanti	M	88	50	150	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	3	2	0	11	19	4	No	No	No
+484	No		M	62	87		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	15	24	7	No	No	No
+485	Si	Decisione del Paziente	F	57	60	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	11	24	0	No	No	No
+486	No		F	64	64	163	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	2	24	7	No	No	No
+487	No		M	84	77	174	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	24	7	No	No	No
+488	No		M	78	64	170	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	Si	No	No	Si	No	Si	Si	Si	Si	Si	Si	No	No	No	No	No	No	No	3	1	4	3	1	0	0	0	1	0	0	2	2	0	3	2.12	7	5	0	1	24	7	No	No	No
+489	No		M	73	54	158	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	4	24	6	No	No	No
+490	No		M	58	64	182	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	2	0	0	0	2	24	6	No	No	No
+491	No		F	88	44	150	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	3	1	0	16	24	7	Si	DC	Si
+492	No		M	56	95	170	Caucasica	IS	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	19	6	No	No	No
+493	No		M	69	78	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	2	0	3	24	6	No	No	No
+494	No		F	77	94	158	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	1.5	6	4	0	10	24	7	No	No	No
+495	No		M	69	120	185	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	2	0	4	24	7	Si	Si	Si
+496	No		M	83	85	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	2	0	1	0	0	0	0	0	2	0	0	0	0	0	1	2	1	0	10	21	7	No	No	No
+497	No		F	84	75	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	2	0	0	0	0	0	0	0	0	0	1.33	3	1	3	0	24	6	No	No	No
+498	No		F	71	82	158	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	1	0	0	0	0	1	2	0	0	0	1.5	2	1	0	1	24	6	No	No	No
+499	No		M	43	90	171	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	NR	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	13	20	6	No	No	No
+500	No		M	46	65	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	14	23	7	No	No	No
+501	No		M	81	82	178	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1	3	3	0	0	22	7	No	No	No
+502	No		F	82	108	165	Caucasica	TIA	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	3	0	0	0	0	0	0	0	2	0	3	0	2	2	5	2	3	0	24	6	No	No	No
+503	No		M	52	66	170	Asiatica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	4	24	7	No	No	No
+504	No		M	88			Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	4	17	22	6	No	DC	No
+505	No		F	63	75	162	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	1	0	0	0	0	0	0	1	0	1	1	0	0	7	24	7	No	No	No
+506	No		M	52	84	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	24	7	No	No	No
+507	No		M	62	90	182	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	5	23	7	No	No	No
+508	No		F	85	55	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	2	24	7	Si	Si	Si
+509	No		M	63	104	168	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	Si	No	No	No	Si	No	Si	Si	No	Si	No	No	No	No	No	No	No	Si	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	5	3	0	0	24	7	No	No	No
+510	No		M	69	78	170	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	2	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1.33	4	2	0	23	24	6	Si	Si	Si
+511	No		M	74	90	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	8	24	6	No	No	No
+512	No		F	82	70	165	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	0	23	6	No	No	No
+513	No		M	77	100	170	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	Si	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	1	1	1	2	0	0	0	0	0	0	1	1	1	1	0	1.14	4	1	0	7	24	6	No	No	No
+514	Si	Dati mancanti	M	89	67	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1	2	2	2	3	24	7	No	DC	No
+515	No		M	47	95	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	1	0	2	24	6	No	No	No
+516	No		M	73	78	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	0	24	7	No	No	No
+517	No		F	21			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	24	5	No	No	No
+518	Si	Dati mancanti	M	80	80	170	Caucasica	IS	No	Si	No	No	No	No	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	1	0	1	0	0	0	0	0	0	1	0	0	1	3	1	1	23	18	2	No	Si	Si
+519	No		F	88	88	160	Caucasica	IS	Si	No	No	No	No	No	Si	No	No	Si	NR	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	2	1	1	0	0	0	0	0	0	0	0	1	0	0	0	1.25	4	2	0	3	22	7	Si	Si	Si
+520	No		F	67	81	163	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	7	23	7	No	No	No
+521	No		M	50	81	175	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	3	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	12	24	7	No	No	No
+522	No		F	89	56	165	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	Si	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	1	0	2	0	0	0	0	1	0	0	0	0	0	1.25	7	3	0	9	24	6	No	DC	No
+523	No		F	89	50	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	1	0	23	7	No	No	No
+524	No		F	65	80	168	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	NR	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	2	0	0	0	0	0	1	0	0	0	0	1.33	3	1	0	1	24	7	No	No	No
+525	Si	Dati mancanti	M	58	70	168	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	1	2	0	3	24	3	No	No	No
+526	No		M	73	72	169	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	1	0	0	0	0	0	0	0	0	0	1	0	1	1	1	0	1	24	7	No	No	No
+528	No		M	61	78	172	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	24	7	No	No	No
+529	No		M	62	93		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	23	7	No	DC	No
+530	No		F	48	66	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	4	24	7	No	No	No
+531	No		F	48	100	166	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	NR	No	Si	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	0	2	1	3	0	0	0	0	0	0	0	0	0	1	1	2	2	2	0	21	24	7	No	No	No
+532	No		M	69	95	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	3	0	0	0	0	0	0	1	0	0	0	0	1	1.5	1	1	0	12	24	6	No	No	No
+533	No		M	83	70	170	Caucasica	TIA	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	0	0	1	0	0	0	0	0	2	0	0	0	0	0	0	1.5	3	2	0	0	24	7	No	No	No
+534	No		F	58	54	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	8	24	6	No	No	No
+535	No		M	38	80	172	Asiatica	IS	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	1	1	0	0	2	0	0	0	0	0	0	0	0	0	0	1.33	1	1	0	3	24	7	No	No	No
+536	No		M	80	83	175	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	1	24	7	No	No	No
+537	No		F	73	73	163	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	1.5	2	1	0	1	24	7	No	No	No
+538	No		M	52	72	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	24	6	No	No	No
+539	No		F	66	58	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	2	0	0	1.5	2	1	0	2	24	6	No	No	No
+540	No		M	69	60	173	Africana	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	2	0	0	24	7	No	No	No
+541	No		F	86	68	155	Caucasica	IS	No	No	No	No	No	No	No	Si	NR	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	1	0	0	0	0	0	0	1	0	1	0	0	1	4	1	0	9	24	7	No	Si	Si
+542	Si	Dati mancanti	M	51	88	170	Caucasica	IS	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	Si	Si	No	No	No	Si	No	No	No	No	No	No	No	3	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	6	10	0	No	No	No
+543	Si	Decisione del Paziente	F	69	55	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	2	7	0	No	No	No
+544	No		M	35	57	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	2	2	0	0	0	0	1	0	2	0	0	2	0	0	0	1.8	3	3	2	3	23	7	No	No	No
+545	No		M	47	98	175	Caucasica	IS	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	2	24	7	No	No	No
+546	No		M	77	84		Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	NR	No	No	No	No	NR	Si	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	4	3	0	4	24	7	No	No	No
+547	No		M	61	100	135	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	4	22	7	No	No	No
+548	No		F	89	57		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	1	0	0	0	1	1	0	0	0	0	0.67	3	1	0	5	24	7	No	Si	Si
+549	Si	Dati mancanti	F	79	48	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	11	24	1	No	No	No
+550	Si	Dati mancanti	M	53	74	180	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	18	24	3	No	No	No
+551	Si	Dati mancanti	M	50	82	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	2	1	0	0	0	0	0	0	0	0	0	0	0	0	1.5	1	1	0	2	9	0	No	No	No
+552	No		M	65	73	171	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	3	0	0	0	0	1	0.5	4	2	0	2	24	7	No	No	No
+553	No		F	83	66	165	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	4	3	0	15	24	7	No	No	No
+554	No		F	80	70	170	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	2	0	0	0	0	0	0	0	0	1	1	1	0	1.2	5	1	2	0	24	6	No	No	No
+555	No		F	79	63	148	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	24	7	No	DC	No
+556	Si	Dati mancanti	F	81	47	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	3	1	0	13	24	3	No	Si	Si
+557	Si	Dati mancanti	M	52	70	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	24	0	No	No	No
+558	Si	Dati mancanti	M	75	66	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	8	24	0	Si	No	Si
+559	No		F	89	50	150	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	2	2	0	0	0	0	0	0	0	0	2	3	0	3	1	2.25	7	3	3	11	23	7	No	DC	No
+560	No		F	70	40	170	Caucasica	IS	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	0	24	6	No	No	No
+561	No		F	65	50	160	Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	24	5	No	DC	No
+562	No		M	79	77	178	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	6	4	1	3	24	7	No	DC	No
+563	No		F	79	52	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	1	3	1	0	2	24	7	No	No	No
+564	No		M	67	62		Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	0	1	1	0	0	1	0	0	0	0	1	0	0	1	0	1	3	4	0	11	24	6	No	No	No
+565	No		M	59	80	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	2	23	6	No	No	No
+566	No		F	77	70	158	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	1	2	2	0	0	0	0	0	0	0	1	0	0	1.33	4	2	2	4	24	6	No	DC	No
+567	No		M	81	80	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	3	2	0	2	24	6	No	No	No
+568	No		M	60	63		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	2	24	6	No	No	No
+569	No		M	83	76		Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	2	1	0	1	24	7	No	No	No
+570	No		M	61	83	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	NR	No	No	No	No	No	No	No	NR	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	15	24	7	No	No	No
+571	No		M	78	83		Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	2	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1.33	5	2	1	3	24	7	No	No	No
+572	Si	Dati mancanti	M	83	95	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	3	24	1	No	No	No
+573	Si	Dati mancanti	F	89	77	160	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	NR	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	2	0	2	0	1	0	0	0	0	2	0	2	0	0	1.8	4	2	2	1	24	2	No	No	No
+574	No		M	73	88	178	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	0	0	24	7	No	No	No
+575	No		F	75	87		Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	NR	No	No	No	No	No	Si	No	No	NR	No	No	No	No	Si	No	Si	0	0	2	0	0	0	0	0	0	0	0	0	1	0	0	1.5	5	2	0	7	24	7	No	No	No
+576	Si	Dati mancanti	M	51	90	180	Asiatica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	6	24	4	No	No	No
+577	No		M	68			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	4	24	6	No	No	No
+578	No		M	56	92	179	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	NR	No	No	No	No	No	No	No	NR	NR	No	No	No	No	No	No	No	0	1	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	24	6	No	No	No
+579	No		F	80	58	158	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	3	1	0	1	24	6	No	No	No
+581	No		M	80	80	182	Caucasica	IS	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0.5	2	1	0	0	24	7	No	No	No
+582	Si	Dati mancanti	M	58	80	167	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	3	24	2	No	No	No
+583	Si	Altro	M	77	74	165	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	1	0	0	0	0	0	0	1	0	0	1	0	0	0.75	4	2	0	3	24	7	No	No	No
+584	No		F	86	67	164	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	1	24	6	No	No	No
+585	No		M	56	78	175	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	2	1	0	0	0	0	1	0	0	1	0	0	0	1.2	3	1	0	5	24	7	No	No	No
+586	No		F	52	57	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	2	24	7	No	No	No
+587	No		F	76	73	158	Caucasica	IS	No	No	No	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	2	1	0	0	0	0	0	1	0	0	0	0	0	1	5	2	0	0	24	7	No	No	No
+588	Si	Decisione del Paziente	F	51	73	157	Caucasica	IS	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	1	1	0	1	1	0	0	3	23	1	No	No	No
+589	No		F	85	61	158	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	3	1	0	1	18	7	No	DC	No
+590	No		M	82	63	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	2	1	0	21	24	7	No	No	No
+591	Si	Dati mancanti	M	78	60	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	Si	0	1	1	0	1	0	1	0	1	0	0	0	0	0	0	1	2	3	0	3	24	0	No	No	No
+592	Si	Decisione del Paziente	F	89	58	160	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	2	3	0	24	0	No	No	No
+593	Si	Dati mancanti	F	39	80	165	Indoamericana	IS	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	2	1	0	1	22	4	No	No	No
+594	No		M	57	125	190	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	24	24	6	No	No	No
+595	No		F	83	60	161	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	2	0	0	0	0	1.5	3	1	0	5	24	7	No	No	No
+596	No		M	81	63	167	Caucasica	TIA	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	1	2	0	0	0	0	0	0	0	1	1	1	0	1.17	4	2	2	3	24	7	No	DC	No
+597	No		M	78	75	175	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	0	24	7	No	No	No
+598	No		M	78	78	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	4	3	0	5	19	7	No	No	No
+599	Si	Dati mancanti	M	75	92	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	0	24	4	No	No	No
+600	No		M	64	70	165	Asiatica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	2	0	0	0	0	0	0	0	0	0	0	1.33	1	0	0	3	23	6	No	No	No
+601	No		F	89	62		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	1	4	3	0	5	24	6	No	Si	Si
+602	No		M	63	85		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	2	0	4	23	6	No	No	No
+603	No		M	41	65	175	Asiatica	IS	No	No	No	No	Si	No	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	4	1	0	2	24	6	No	No	No
+604	Si	Decisione del Paziente	M	79	96	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	2	0	0	0	0	0	0	2	3	2	0	5	24	1	No	No	No
+605	Si	Decisione del Paziente	F	75	75	165	Caucasica	IS	No	Si	Si	No	No	No	Si	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	NR	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	5	3	0	25	24	0	Si	No	Si
+606	No		F	29	68	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	2	24	6	No	No	No
+607	No		M	67	83	190	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	Si	0	1	1	0	1	0	0	0	1	0	0	1	0	0	0	1	3	4	0	11	24	7	No	No	No
+608	No		M	60	84	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	1	0	2	21	7	No	No	No
+609	Si	Dati mancanti	M	54	102	178	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	2	0	0	1.25	2	2	0	1	24	4	No	No	No
+610	No		M	51	67		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	8	24	7	No	No	No
+611	No		M	65	108	180	Caucasica	TIA	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0.67	2	1	0	1	24	7	No	No	No
+612	Si	Dati mancanti	F	73	90	165	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	2	2	0	2	0	0	0	0	0	2	0	3	0	1	2	5	3	1	13	24	1	No	DC	No
+613	No		F	78	72	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	0	1	2	0	0	0	0	0	0	0	0	0	1	0	0	1.33	3	2	1	2	24	7	No	No	No
+614	Si	Dati mancanti	F	88	66	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	1	24	2	No	Si	Si
+615	No		M	85			Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	4	1	0	4	24	7	No	No	No
+616	No		M	67	92		Caucasica	IS	NR	NR	NR	NR	NR	NR	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1.33	3	1	0	23	24	6	Si	No	Si
+617	No		F	74	65	160	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	2	0	0	1	0	1	0	0	0	0	0	0	0	0	0	1.33	3	2	0	6	24	7	No	No	No
+618	No		M	85	70	160	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	1	0	0	1	0	0	0	0	0	0	1	0	0	1	5	2	0	5	24	7	No	No	No
+619	No		F	79	51	160	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	1	1	0	0	0	0	0	0	1	0	0	0	0	1	4	1	3	6	22	6	Si	No	Si
+620	No		M	67	80	175	Africana	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	2	24	6	No	No	No
+621	No		M	35	94	180	Caucasica	TIA	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	0	24	5	No	No	No
+622	No		M	59	80	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	24	6	Si	Si	Si
+623	Si	Altro	M	48	104	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	4	24	0	No	No	No
+624	Si	Altro	M	67	82	166	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	1	0	2	24	6	No	No	No
+625	No		M	55	61		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	2	24	7	No	No	No
+626	Si	Dati mancanti	M	73	82	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	8	24	1	No	No	No
+627	No		M	78	73	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	NR	No	No	No	No	No	No	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	2	2	1	0	2	24	7	No	No	No
+628	No		M	83			Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	1	24	7	No	No	No
+629	No		M	74	112	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	1	0	0	0	0	0	0	2	0	0	0	0	0	0.75	2	2	0	0	24	7	No	No	No
+630	No		F	89	53	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	1	0	2	24	6	No	No	No
+631	No		F	85	64		Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	5	3	1	3	24	7	No	DC	No
+632	No		M	69	72		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	0	4	24	7	No	No	No
+633	Si	Dati mancanti	F	78	63	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	0	0	0	1	0	2	0	0	2	0	0	0	1	0	0	1.5	3	2	0	10	24	4	No	No	No
+634	No		F	79	58	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	2	3	3	0	1	24	7	Si	Si	Si
+635	No		M	76	70	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	1	24	7	No	No	No
+636	No		M	84	83	165	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	2	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1.33	4	4	0	7	21	7	No	No	No
+637	No		F	67	53	150	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	1	0	1	0	0	0	0	0	0	0	0	0	1	3	2	0	1	24	7	No	No	No
+638	No		M	80	80	169	Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	0	2	0	0	3	0	1	0	3	3	0	0	1	0	3	1.67	2	2	0	0	24	7	No	No	No
+639	No		M	58			Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	14	24	6	No	No	No
+640	No		M	76	89	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	0	0	1	0	1	0	0	0	0	0	1	0	0	0	1	2	2	1	6	24	7	No	No	No
+641	No		M	79	90	180	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	2	0	0	0	1	0	1	2	0	0	0	0	0	1	5	2	1	4	24	7	No	DC	No
+642	No		M	24	62		Asiatica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	NR	No	No	No	No	No	0	2	1	0	0	0	0	0	0	0	0	0	0	0	0	1.5	1	1	0	4	24	6	No	DC	No
+643	No		M	37	83		Asiatica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	24	7	No	No	No
+644	No		F	78	58	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	3	1	4	24	7	No	No	No
+645	No		F	43	46	153	Asiatica	TIA	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	24	7	No	No	No
+646	No		F	68	73		Africana	IS	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	2	2	0	0	2	5	3	2	10	24	7	No	No	No
+647	No		M	49	80	167	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	Si	No	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	1	1	24	7	No	No	No
+648	No		M	65	70	170	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	1	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	5	24	7	No	No	No
+649	No		M	84	67	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	0	24	6	No	No	No
+650	No		M	45	82	185	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	24	6	No	No	No
+651	Si	Dati mancanti	F	68	55	160	Caucasica	TIA	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	1	0	1	0	0	0	0	0	0	0	0	0	1	3	2	0	0	24	1	No	No	No
+652	No		M	65	68	175	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	Si	Si	No	Si	No	No	No	Si	Si	No	No	No	No	No	No	2	1	2	2	0	0	0	0	0	1	0	0	1	2	0	1.33	3	1	0	12	21	7	No	No	No
+653	No		M	82	75	175	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	0	1	0	0	0	2	0	0	0	2	0	0	0	0	0	1	2	2	0	2	24	7	No	No	No
+654	No		M	76	60	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	2	0	3	24	7	No	No	No
+655	No		M	77	65		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	2	2	0	1	23	7	No	No	No
+656	No		M	70			Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	3	0	7	24	7	No	No	No
+657	No		F	79		160	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	2	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1.5	6	3	1	9	24	7	No	No	No
+658	No		M	49	75	165	Asiatica	IS	No	No	No	No	Si	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	5	24	7	No	No	No
+659	No		M	59	84	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	20	24	7	No	No	No
+660	No		M	83	62	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	2	1	0	3	18	5	No	No	No
+661	Si	Dati mancanti	M	85	70	165	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	1	2	0	0	0	0	0	0	0	2	0	1	0	0	0	1	4	3	1	17	22	1	Si	Si	Si
+662	No		M	62	76	180	Caucasica	IS	No	No	No	No	Si	No	Si	Si	Si	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	0	0	0	2	2	0	1.67	3	2	0	3	24	7	No	No	No
+663	No		F	89	53	145	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	2	0	0	0	0	1.5	3	1	0	0	24	7	No	DC	No
+664	Si	Dati mancanti	M	50	70	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	2	0	1	24	3	No	No	No
+665	No		M	68	96	175	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	Si	Si	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	3	3	0	0	21	6	No	DC	No
+666	No		M	46	73	172	Caucasica	IS	NR	NR	NR	NR	NR	NR	No	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	No	Si	No	No	No	No	No	3	1	0	0	0	0	0	0	0	0	0	0	0	1	1	2	1	0	0	6	24	7	No	No	No
+667	No		M	82	67	174	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	No	Si	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	1	2	2	0	2	1	0	0	0	0	0	2	0	0	1.57	5	2	0	1	24	7	No	No	No
+668	No		F	80	71	152	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	NR	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	3	3	3	0	0	0	0	0	0	0	0	0	3	0	4	3	4	1	2	1	24	7	No	No	No
+669	Si	Dati mancanti	M	88	67	167	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	1	0	0	0	0	0	2	0	0	0	0	0	0.67	3	2	3	4	23	0	No	No	No
+670	Si	Dati mancanti	F	69	79	158	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	2	0	0	0	0	1.5	2	1	0	1	24	0	No	No	No
+671	Si	Dati mancanti	F	84	66		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	1	3	2	24	0	No	No	No
+672	Si	Dati mancanti	M	77			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	2	23	0	No	No	No
+673	No		F	58			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	3	24	6	No	No	No
+674	No		F	85	67		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	24	7	No	No	No
+675	No		M	44	62	170	Asiatica	IS	No	No	No	No	No	No	No	Si	No	No	NR	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	0	1	0	0	0	1	0	0	0	0	0	0	1	0	0	1	1	0	0	1	24	7	No	No	No
+676	No		M	80	70	178	Caucasica	IS	Si	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	Si	No	NR	NR	NR	No	No	No	No	Si	1	1	0	0	0	0	0	0	2	2	0	2	1	0	0	1.17	3	3	0	3	24	7	No	No	No
+677	No		M	68	80	185	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	3	0	4	24	6	No	DC	No
+678	No		M	84	65		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	3	2	1	1	24	7	No	No	No
+679	No		F	78	96		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1	4	3	0	5	24	6	No	No	No
+680	No		M	81			Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	NR	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	1	1	0	0	0	0	0	1	0	0	1	0	0	0.8	4	2	0	4	24	7	No	No	No
+681	No		F	89	60	165	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	2	0	0	0	0	1.5	4	2	3	6	24	7	No	DC	No
+682	No		M	67	49	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	4	24	6	No	No	No
+683	Si	Dati mancanti	M	83	106	190	Caucasica	TIA	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	3	2	0	0	24	0	No	No	No
+684	No		M	73	90	185	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	18	24	7	No	DC	No
+685	No		M	70	70	170	Caucasica	IS	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	1	0	0	1	1	0	0.75	4	2	1	3	24	7	No	No	No
+686	Si	Dati mancanti	M	57	119		Africana	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	0	3	0	2	0	0	0	0	0	0	0	0	0	0	1	2.5	2	2	0	4	24	3	No	No	No
+687	No		F	66	53		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	2	1	0	16	24	6	No	No	No
+688	No		M	39	92	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	1	0	8	24	7	No	No	No
+689	No		M	85	80	175	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	2	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	3	1	0	5	24	7	No	DC	No
+690	No		M	82	70	170	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	4	2	0	6	24	6	No	No	No
+691	No		M	87	70	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	0	2	0	0	0	1	0	0	0	1	0	0	0	0	0	1	3	3	0	8	24	7	No	DC	No
+692	No		M	59	70	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	0	23	7	No	No	No
+693	No		M	32	105	202	Caucasica	IS	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	24	7	No	No	No
+694	No		M	74			Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	0	0	0	0	0	0	0	0	0	0	0	2	0	0	1.5	4	2	0	1	15	7	No	No	No
+695	Si	Altro	F	89	60	150	Caucasica	IS	No	No	No	No	Si	No	No	No	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	4	0	0	0	0	0	1	0	0	0	1	1.75	5	2	3	4	13	0	No	No	No
+696	Si	Dati mancanti	F	79	62		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1	4	3	0	19	24	0	No	No	No
+697	Si	Dati mancanti	F	77			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	0	1	0	0	0	0	0	0	2	0	0	0	0	0	0	1.5	4	3	0	2	23	0	No	No	No
+698	No		F	86	88	170	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	1	5	1	2	2	24	7	No	DC	No
+699	No		M	77	90	180	Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	2	2	2	0	0	0	0	0	0	0	0	0	0	1.75	5	3	0	1	22	7	No	No	No
+700	No		M	68	58	170	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	0	24	5	No	No	No
+701	No		F	62	62	150	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	0	24	7	No	No	No
+702	No		M	79	95	170	Caucasica	IS	No	No	No	No	Si	No	No	Si	Si	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	Si	2	2	0	0	0	0	0	0	0	0	0	0	2	0	0	2	4	3	0	2	24	7	No	DC	No
+703	No		M	69	67	165	Asiatica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1.5	2	3	0	1	24	7	No	No	No
+704	No		M	80	56	165	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	2	0	0	0	0	0	0	0	0	0	0	1.67	3	1	0	2	24	7	No	No	No
+705	No		M	82	75	173	Caucasica	IS	NR	NR	NR	NR	NR	NR	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	3	1	0	13	24	7	No	No	No
+706	Si	Dati mancanti	M	58	97	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	1	0	1	3	0	No	No	No
+707	Si	Dati mancanti	M	46	83	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	Si	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	11	10	0	No	No	No
+708	Si	Dati mancanti	M	87	70	170	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	No	Si	Si	No	No	No	No	No	Si	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	4	4	0	4	6	0	No	No	No
+709	Si	Dati mancanti	F	81	51	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	0	1	0	0	0	0	0	0	2	0	0	0	0	0	0	1.5	3	2	1	2	1	0	No	No	No
+710	Si	Dati mancanti	M	67	97	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	NR	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	1	4	0	No	No	No
+711	Si	Dati mancanti	M	81	50	174	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	Si	0	1	0	0	0	0	0	0	1	1	0	0	1	0	0	0.75	3	2	0	3	9	0	No	No	No
+712	Si	Dati mancanti	M	81	77	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	1	0	0	0	0	2	0	0	0	0	0	0.5	2	1	0	18	24	3	No	No	No
+713	Si	Dati mancanti	F	74	49		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	2	0	0	0	2	0	0	0	0	0	0	0	0	0	2	3	2	0	0	24	0	No	No	No
+714	Si	Dati mancanti	F	77	79	170	Caucasica	IS	No	No	Si	No	No	No	Si	Si	Si	No	No	No	Si	No	NR	NR	No	No	Si	Si	No	No	No	No	No	No	No	1	1	0	2	1	0	0	0	0	0	1	0	1	1	0	1.17	6	2	2	7	23	4	No	No	No
+715	No		M	67	80	180	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	3	24	7	No	No	No
+716	No		F	87	68	165	Caucasica	IS	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	4	2	0	19	24	7	Si	Si	Si
+717	No		F	89	70	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	2	8	24	7	No	No	No
+718	No		F	60	72	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	15	24	7	No	No	No
+719	Si	Dati mancanti	F	44	72	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	23	24	4	No	No	No
+720	No		M	63	75	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	2	24	5	No	No	No
+721	No		M	82	70	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	2	1	0	4	24	6	No	No	No
+722	No		F	73	90	165	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	0	1	0	0	3	0	0	0	0	0	0	0	2	2	1	2	4	2	2	3	24	7	No	No	No
+723	No		M	73			Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0.67	1	1	2	1	24	7	No	No	No
+724	No		M	69	86		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	24	7	No	No	No
+725	No		M	63	82		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	1	24	5	No	No	No
+726	No		F	76	91		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	3	1	3	5	24	6	No	No	No
+727	No		F	56	105		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	24	6	No	No	No
+728	Si	Dati mancanti	F	76	75	167	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	Si	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	Si	1	1	2	0	0	0	0	0	0	0	0	1	1	0	0	1.2	8	4	1	1	24	4	No	No	No
+729	No		F	51	45	150	Caucasica	TIA	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	0	24	6	No	No	No
+730	No		M	71	85	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	2	24	6	No	DC	No
+731	No		M	27	80	185	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	24	7	No	No	No
+732	No		F	77			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	2	23	7	No	Si	Si
+733	Si	Dati mancanti	F	87	65	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	8	24	0	No	No	No
+734	No		F	83			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	4	3	0	10	23	6	No	No	No
+735	No		F	60	65	160	Africana	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	1	0	0	0	0	0	0	0	2	0	1	1	0	0	16	24	7	No	No	No
+736	No		M	60	98	183	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	24	7	No	No	No
+737	No		F	75	73	165	Caucasica	IS	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	4	2	0	4	24	7	No	No	No
+738	No		F	82	71	163	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	5	2	2	5	24	6	No	No	No
+739	No		M	32	80	182	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	24	6	No	No	No
+740	No		M	72	72	180	Caucasica	IS	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	0	0	24	7	No	No	No
+741	No		M	68	82	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	2	0	0	24	7	No	No	No
+742	No		M	79			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	2	0	10	24	7	No	No	No
+743	No		F	83	62	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	2	24	7	No	No	No
+744	No		F	83	71	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	3	1	0	4	24	7	No	No	No
+745	No		M	73	78	177	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	1	0	0	0	0	0	1	0	0	0	0	0	0.67	2	2	0	2	24	6	No	No	No
+746	No		M	69			Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	2	2	0	2	24	7	No	No	No
+747	No		M	80	59	168	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	1	0	0	0	0	1	0	0	0	0	0	0.67	2	1	0	4	18	7	No	DC	No
+748	No		F	76	58	160	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	3	3	0	0	0	0	0	0	0	0	0	0	0	2	3	5	2	2	1	24	6	No	No	No
+749	No		M	76	87	177	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	2	1	0	0	0	0	0	0	1	0	0	0	0	0	0	1.33	3	1	0	2	24	5	No	No	No
+750	No		M	81	81	174	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	4	24	7	No	No	No
+751	Si	Dati mancanti	M	74	82	186	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	2	2	2	0	0	0	0	0	0	0	0	0	0	0	0	2	2	1	0	1	24	0	Si	No	Si
+752	No		F	77	52	150	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	1	0	3	24	7	No	No	No
+753	No		M	63	59	167	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	5	23	7	No	No	No
+754	No		F	79	79	165	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	5	2	0	3	24	7	No	No	No
+755	No		M	64	86		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	9	24	7	No	No	No
+756	No		M	74	72		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	1	0	0	0	0	0	1	0	0	0	0	0	0.67	2	2	0	3	24	6	No	No	No
+757	No		M	66	68	170	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0.67	2	2	0	4	24	7	No	No	No
+758	No		F	26	51		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	24	7	No	DC	No
+759	No		M	69			Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	3	3	0	10	24	7	No	No	No
+760	Si	Dati mancanti	M	75	91		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	2	0	0	0	0	0	2	0	0	0	0	0	1	3	2	0	11	24	4	No	No	No
+761	No		F	19	40	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	7	20	6	No	DC	No
+762	No		M	65			Caucasica	IS	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	1	24	6	No	DC	No
+763	Si	Decisione del Paziente	M	59	72	165	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	11	0	No	No	No
+764	No		M	67			Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	2	2	1	0	3	24	7	No	No	No
+765	Si	Dati mancanti	F	75			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	NR	No	No	No	NR	NR	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	2	0	11	24	0	No	No	No
+766	No		M	49			Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	No	No	No	No	No	No	No	No	No	No	No	Si	Si	NR	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	23	6	No	No	No
+767	No		M	68	71		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	1	2	2	0	19	24	7	No	No	No
+768	No		M	63	87		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	23	6	No	No	No
+769	No		M	82			Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	Si	No	No	No	No	No	No	No	No	No	No	No	NR	NR	No	No	No	No	No	No	0	2	0	0	0	1	0	0	0	0	0	0	2	0	0	1.67	4	2	0	2	24	6	No	No	No
+770	No		F	72			Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	Si	No	Si	2	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1.25	4	3	0	4	24	6	No	No	No
+771	No		F	79			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	3	24	7	No	No	No
+772	No		M	80			Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	NR	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	5	4	0	3	24	7	No	No	No
+773	No		M	78			Caucasica	IS	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0.67	3	2	0	2	24	6	No	No	No
+774	No		M	63			Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	3	0	0	0	0	0	0	0	0	0	1	0	1	1.67	3	1	3	10	24	7	No	No	No
+775	No		F	85	61		Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	No	Si	No	Si	Si	Si	No	No	No	No	No	No	No	No	Si	2	2	2	1	0	0	0	0	0	0	0	0	1	1	0	1.6	6	4	3	5	24	7	No	No	No
+776	No		M	73	56		Africana	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	2	2	3	1	4	24	7	No	No	No
+777	No		F	69	60	162	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	1	2	1	3	1	0	0	1	1	0	0	0	2	0	1	1.5	3	2	0	3	24	6	No	No	No
+778	No		M	66	80	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	2	3	0	5	24	6	No	No	No
+779	No		F	89	55	165	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	Si	No	No	No	Si	Si	Si	Si	No	No	No	No	No	No	No	No	No	Si	2	2	2	0	0	0	0	0	1	0	0	2	2	0	0	1.83	8	4	3	22	24	5	No	No	No
+780	No		F	76	65	160	Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	2	0	0	1.5	5	2	0	1	24	6	No	No	No
+781	No		F	73	65	160	Caucasica	IS	No	No	No	No	No	No	Si	No	Si	No	No	No	Si	Si	Si	Si	Si	No	Si	Si	No	No	Si	No	No	No	Si	2	2	3	3	0	0	0	0	3	0	2	0	1	0	3	2.29	5	4	3	2	24	6	Si	Si	Si
+782	No		F	67	65	170	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	1	24	6	No	No	No
+783	No		M	49	104	190	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	0	2	0	1	0	0	0	0	0	3	0	0	0	0	1	1	1	2	0	21	22	7	No	No	No
+784	Si	Dati mancanti	F	65	60	160	Asiatica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	2	24	0	No	No	No
+785	No		M	79	96		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	1	2	2	0	0	0	0	0	2	0	0	0	0	0	0	1.75	3	3	0	2	24	6	No	No	No
+786	No		F	67			Caucasica	IS	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	2	0	3	22	7	No	No	No
+787	No		M	86			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	2	1	0	0	0	0	0	0	0	0	0	0	0	0	1.5	3	3	0	5	24	7	No	Si	Si
+788	No		M	54	95	170	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	Si	2	1	1	2	0	0	0	0	0	0	2	0	2	0	0	1.67	2	1	0	4	24	7	No	No	No
+789	No		M	73	85	182	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	3	23	7	No	No	No
+790	No		M	78			Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	Si	No	No	No	No	No	No	No	No	Si	No	NR	NR	NR	NR	Si	No	No	No	Si	2	2	1	0	0	0	0	1	2	0	0	0	2	0	0	1.67	4	4	0	1	24	6	No	No	No
+791	No		F	66			Indoamericana	IS	NR	NR	NR	NR	NR	NR	Si	Si	No	Si	No	No	No	No	No	No	Si	No	No	No	NR	NR	No	No	No	No	Si	0	1	0	0	0	1	0	1	0	0	1	0	1	0	0	1	6	4	0	1	24	7	No	No	No
+792	Si	Dati mancanti	M	69	60	165	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	5	15	0	No	No	No
+793	No		M	77			Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	No	No	No	No	No	No	No	No	No	No	No	NR	NR	NR	NR	No	No	No	No	No	0	2	0	0	1	0	0	0	0	0	0	0	0	0	0	1.5	3	2	0	2	24	7	No	No	No
+794	Si	Dati mancanti	F	89	65	150	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	1	1	2	24	4	No	No	No
+795	No		M	75	65	175	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	Si	No	No	Si	NR	NR	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	2	0	9	24	5	No	No	No
+796	No		F	82			Caucasica	IS	No	No	No	No	No	No	Si	No	No	Si	NR	No	No	No	No	No	No	No	No	No	NR	NR	No	No	No	No	No	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	6	3	0	3	24	7	No	No	No
+797	No		F	67	86	160	Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	No	No	No	No	No	No	No	No	No	Si	No	No	Si	NR	NR	Si	No	No	No	Si	0	1	0	0	0	0	0	0	3	0	0	0	0	0	1	2	3	4	0	17	24	7	No	No	No
+798	No		M	49	87		Asiatica	IS	NR	NR	NR	NR	NR	NR	Si	No	No	No	NR	No	No	No	No	No	No	No	NR	NR	NR	NR	No	No	No	No	No	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	1.5	1	1	0	4	24	7	No	No	No
+799	No		F	85			Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	4	2	0	4	24	6	No	No	No
+800	No		M	68	80		Caucasica	IS	NR	NR	NR	NR	NR	NR	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	2	24	5	No	No	No
+801	No		M	76			Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	2	2	1	2	24	6	No	DC	No
+802	No		M	55	76		Asiatica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	10	24	6	No	No	No
+803	No		M	89	65	170	Caucasica	IS	No	No	No	No	No	No	No	No	Si	Si	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	6	2	0	4	24	6	No	No	No
+804	No		M	69	82		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	2	0	0	24	5	No	No	No
+805	No		M	50	72	180	Africana	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	24	5	No	No	No
+806	No		F	84	75		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	4	3	0	3	24	7	Si	Si	Si
+807	Si	Dati mancanti	F	43	60	158	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	3	0	7	No	No	No
+808	Si	Dati mancanti	F	81	72	161	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	14	0	7	No	DC	No
+809	Si	Dati mancanti	F	86	40	160	Caucasica	IS	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	0	1	0	0	0	0	0	2	0	0	1	0	1	0	0	1.25	4	3	1	25	0	7	No	DC	No
+810	Si	Altro	F	81			Caucasica	IS	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	8	0	0	No	No	No
+811	Si	Altro	F	86	54	160	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0	0	0	No	No	No
+812	Si	Altro	M	47	78	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	No	No	No
+813	Si	Dati mancanti	F	81	51		Caucasica	IS	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	2	0	0	0	0	0	0	0	0	1	0	2	0	0	1.67	5	2	3	10	0	0	No	No	No
+814	Si	Altro	M	88	78	184	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	2	3	1	0	0	0	0	0	0	0	0	1	2	2	1	2	2	0	0	No	No	No
+815	Si	Altro	F	70	71	166	Caucasica	IS	No	Si	No	No	No	No	Si	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	2	0	22	0	0	No	No	No
+816	Si	Dati mancanti	M	59	70	170	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	2	1	1	0	3	0	0	No	No	No
+817	Si	Decisione del Paziente	M	51	90	170	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	2	0	1	0	4	0	0	No	No	No
+818	Si	Dati mancanti	F	89	60		Caucasica	IS	No	No	No	No	No	No	Si	No	Si	Si	NR	No	No	No	No	No	Si	No	No	NR	NR	No	No	No	No	No	Si	1	2	2	0	0	0	0	0	0	0	0	1	0	0	0	1.5	7	4	1	3	14	4	No	No	No
+820	Si	Dati mancanti	M	58	72	170	Caucasica	IS	No	No	No	Si	No	No	No	No	No	No	No	No	NR	No	No	No	No	No	NR	Si	Si	Si	No	No	No	No	NR	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	4	0	0	No	No	No
+821	Si	Dati mancanti	M	86	72	172	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	5	0	0	No	No	No
+822	Si	Dati mancanti	F	86	60	170	Caucasica	IS	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	6	2	3	0	0	0	No	No	No
+823	Si	Dati mancanti	F	72	52	155	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	2	0	4	0	0	No	No	No
+824	Si	Dati mancanti	F	80	76	160	Caucasica	IS	No	No	No	No	No	No	No	Si	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	0	1	0	2	0	0	0	0	0	1	2	2	0	0	1.6	7	2	2	6	5	0	No	No	No
+825	Si	Dati mancanti	M	75	71	180	Caucasica	TIA	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	0	1	0	0	3	0	0	0	0	0	0	0	0	1	1	2	3	3	0	0	0	0	No	No	No
+826	Si	Dati mancanti	M	64			Caucasica	IS	NR	NR	NR	NR	NR	NR	No	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	0	0	0	3	0	0	0	1	1.67	0	1	0	0	0	0	No	No	No
+827	Si	Dati mancanti	M	65	85	185	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	0	0	0	1	0	3	0	0	0	0	0	0	0	0	1	2	1	0	0	1	0	0	No	No	No
+828	Si	Dati mancanti	F	68	62	160	Caucasica	IS	No	No	No	No	No	No	No	No	Si	No	NR	No	No	Si	NR	Si	No	No	No	No	No	No	No	No	No	No	No	3	1	0	0	0	0	0	0	0	0	0	0	0	0	1	2	4	1	2	3	0	0	No	No	No
+829	Si	Dati mancanti	M	89	56	162	Caucasica	IS	No	No	No	Si	Si	No	No	No	No	Si	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	4	3	0	2	0	0	No	No	No
+830	Si	Dati mancanti	M	89	75	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0.5	3	2	2	6	0	0	No	No	No
+831	Si	Dati mancanti	M	72	100	170	Caucasica	IS	No	No	Si	No	Si	No	Si	Si	Si	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	0	1	1	1	0	0	0	0	0	0	0	0	3	0	1	1.5	4	3	1	0	0	0	No	No	No
+832	Si	Dati mancanti	M	60	99	190	Caucasica	TIA	No	No	No	No	No	No	Si	No	No	No	NR	No	NR	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	1	1	0	1	0	0	No	No	No
+833	Si	Dati mancanti	F	89	53	145	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	0	0	0	2	0	0	0	1	0	0	0	0	0	0	1.33	3	1	1	5	0	0	No	No	No
+834	No		M	84	76	175	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0.75	3	2	0	23	22	7	No	No	No
+835	Si	Dati mancanti	M	88	51	165	Caucasica	IS	No	No	No	No	No	No	Si	Si	Si	No	No	No	Si	No	No	No	No	No	No	No	No	No	Si	No	No	No	Si	2	2	2	2	2	0	0	0	2	2	1	2	2	0	0	1.7	5	3	0	1	24	4	No	DC	No
+836	No		M	71	83	182	Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	3	24	6	No	No	No
+837	No		M	85			Caucasica	TIA	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	NR	NR	No	No	No	No	No	Si	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0.5	2	1	0	0	24	7	No	No	No
+838	Si	Dati mancanti	M	83	58		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0.5	2	1	0	2	24	4	No	No	No
+839	Si	Dati mancanti	M	65	83		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	Si	No	No	2	1	0	0	0	1	0	0	1	0	0	0	0	0	0	1.25	1	1	0	1	24	3	No	No	No
+840	No		F	80	68		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	2	0	0	1	0	1.5	4	2	0	3	24	7	No	No	No
+841	No		M	63	73		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	17	7	No	No	No
+842	No		M	75	75		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	Si	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	1	2	2	3	2	23	7	No	No	No
+843	No		F	64			Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	9	24	6	No	No	No
+844	No		F	80	56		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	3	1	0	5	24	7	No	No	No
+845	No		M	55	75		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	24	6	No	No	No
+846	No		F	82	83		Caucasica	IS	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	5	2	0	0	24	6	No	Si	Si
+847	No		M	58	91		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	19	16	7	No	No	No
+848	No		F	49	64		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	24	6	No	No	No
+849	No		F	89	47		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	3	20	22	5	No	No	No
+850	No		M	69	87	185	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	24	7	No	Si	Si
+851	No		M	69	100	183	Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	0	24	7	No	No	No
+852	No		F	70	79		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	5	24	7	No	No	No
+853	No		F	78	64		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	1	22	7	No	No	No
+854	No		F	74	52	150	Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	3	2	0	8	24	7	No	No	No
+855	No		F	87	68		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	3	1	0	0	24	7	No	No	No
+856	No		M	73	93		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	Si	No	No	No	No	No	No	No	Si	1	1	0	1	0	0	0	0	0	1	0	0	1	1	0	0.8	1	1	0	2	24	6	No	No	No
+857	No		F	79	66		Caucasica	IS	No	No	No	No	No	No	No	Si	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	1	0	3	0	0	0	0	0	0	0	1	0	1	1.5	5	1	2	3	24	6	No	No	No
+858	No		M	79	80		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	2	2	1	0	3	24	6	No	No	No
+859	No		M	65	64		Caucasica	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	2	1	0	3	24	7	No	No	No
+860	Si	Decisione del Paziente	M	70	70		Africana	IS	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	2	0	6	19	0	No	No	No
+861	No		M	64	65		Asiatica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	24	7	No	No	No
+862	Si	Dati mancanti	F	73	72		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	1	0	1	0	0	1	2	1	0	2	24	2	No	No	No
+863	No		F	44	60		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	24	6	No	No	No
+864	No		M	64	90		Caucasica	IS	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	15	21	7	No	No	No
+865	No		M	74	85		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	4	24	7	No	DC	No
+866	No		F	43	74		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	24	7	No	No	No
+867	Si	Dati mancanti	M	68	63		Caucasica	IS	No	No	No	No	No	No	No	Si	No	Si	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	4	2	0	1	24	0	No	No	No
+868	No		M	80	72		Caucasica	IS	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	No	Si	No	No	No	No	No	No	Si	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	2	7	24	7	No	No	No

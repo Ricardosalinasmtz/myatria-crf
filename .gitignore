@@ -1,0 +1,18 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# raw data: original files (contain sensitive free text) are NEVER tracked
+data/raw/
+*.xlsx
+*.xls
+
+# scratch and recoverable deletions (keep the folders only)
+tmp/*
+!tmp/.gitkeep
+trash/*
+!trash/.gitkeep
